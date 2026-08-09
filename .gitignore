@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+inference/ca-bundle.pem
+# large intermediate arrays are regenerable via generate_dataset.py
+# (kept in repo for reproducibility of the committed benchmark run)

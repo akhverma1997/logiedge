@@ -1,0 +1,5 @@
+numpy<2.0
+scipy
+paho-mqtt
+tflite-runtime==2.14.0 ; platform_machine != "arm64"
+tensorflow==2.16.2 ; platform_machine == "arm64"

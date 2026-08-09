@@ -1,0 +1,4 @@
+variant,mean_latency_ms,mean_latency_us,p95_latency_ms,p95_latency_us,size_kb,accuracy_pct,energy_mj,energy_uj,recall_class0,recall_class1,recall_class2
+M1_FP32,0.00103,1.03,0.00111,1.11,5.16,100.0,0.02055,20.55,100.0,100.0,100.0
+M2_INT8,0.00101,1.01,0.00102,1.02,3.36,100.0,0.02028,20.28,100.0,100.0,100.0
+M3_Pruned_INT8,0.00101,1.01,0.00102,1.02,3.36,100.0,0.02014,20.14,100.0,100.0,100.0

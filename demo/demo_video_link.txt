@@ -1,0 +1,9 @@
+LogiEdge Demo Video
+====================
+Paste your YouTube (unlisted) or Google Drive ("anyone with the link") URL here
+before submission, and also in the Final Report.
+
+Video link: <PASTE LINK HERE>
+
+Reminder: test the link from an incognito browser window before submitting.
+See DEMO_RUNBOOK.md for the shot list.

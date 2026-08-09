@@ -1,0 +1,8 @@
+Normalisation experiment (Task C2)
+  correct stats          : 100.00% accuracy
+  stats shifted +3 sigma : 89.06% accuracy
+  degradation            : 10.94 percentage points
+
+Conclusion: freezing correct normalisation stats is a safety requirement.
+Shifted/contaminated stats (e.g. recomputed from drifting live data)
+measurably degrade classification of cold-chain violations.

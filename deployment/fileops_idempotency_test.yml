@@ -1,0 +1,15 @@
+---
+- name: LogiEdge file-ops idempotency check
+  hosts: all
+  gather_facts: false
+  vars:
+    deploy_dir: /tmp/logibridge_ansible_test/opt
+    model_src: /Users/mtokas/Desktop/Intuit/logibridge/training/models/m2_int8.tflite
+    refdist_src: /Users/mtokas/Desktop/Intuit/logibridge/monitoring/reference_dist.json
+  tasks:
+    - name: 1. Ensure deploy dir exists
+      ansible.builtin.file: { path: "{{ deploy_dir }}", state: directory, mode: "0755" }
+    - name: 2. Copy model
+      ansible.builtin.copy: { src: "{{ model_src }}", dest: "{{ deploy_dir }}/model.tflite", mode: "0644" }
+    - name: 3. Copy reference_dist
+      ansible.builtin.copy: { src: "{{ refdist_src }}", dest: "{{ deploy_dir }}/reference_dist.json", mode: "0644" }
